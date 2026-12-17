@@ -1,0 +1,9 @@
+{
+  "_comment": "Example .claude/settings.json for a Claude Code project. The deny list blocks tools completely in this project. Tool names depend on how your mail connector is installed: check the exact names in your session (e.g. with /permissions) and replace them.",
+  "permissions": {
+    "deny": [
+      "mcp__Gmail__send_message",
+      "mcp__Gmail__reply"
+    ]
+  }
+}
