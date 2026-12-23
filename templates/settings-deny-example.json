@@ -1,9 +1,23 @@
 {
-  "_comment": "Example .claude/settings.json for a Claude Code project. The deny list blocks tools completely in this project. Tool names depend on how your mail connector is installed: check the exact names in your session (e.g. with /permissions) and replace them.",
+  "_comment": "Example for .claude/settings.json. deny: Claude can't use the tool at all. ask: Claude stops and asks you every time. The names are for Gmail and Google Calendar. Each tool is listed twice, because it is called mcp__Gmail__... in a cloud session (browser, phone) and mcp__claude_ai_Gmail__... in the terminal and in code editors. Another mail tool, for example Outlook: ask Claude to list every tool that sends, replies or forwards, and put those names here too. This file does not apply in a cloud session with more than one repo, after you add a repo to a running session, or in the threads of a Claude project. So also set these tools to Blocked in the connector itself.",
   "permissions": {
     "deny": [
       "mcp__Gmail__send_message",
-      "mcp__Gmail__reply"
+      "mcp__Gmail__reply",
+      "mcp__Gmail__forward",
+      "mcp__claude_ai_Gmail__send_message",
+      "mcp__claude_ai_Gmail__reply",
+      "mcp__claude_ai_Gmail__forward"
+    ],
+    "ask": [
+      "mcp__Google_Calendar__create_event",
+      "mcp__Google_Calendar__update_event",
+      "mcp__Google_Calendar__delete_event",
+      "mcp__Google_Calendar__respond_to_event",
+      "mcp__claude_ai_Google_Calendar__create_event",
+      "mcp__claude_ai_Google_Calendar__update_event",
+      "mcp__claude_ai_Google_Calendar__delete_event",
+      "mcp__claude_ai_Google_Calendar__respond_to_event"
     ]
   }
 }

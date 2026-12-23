@@ -4,27 +4,40 @@
     "due: when the routine should start, as cron (minute hour day month weekday) plus its time zone in tz.",
     "late_after_min: how many minutes after the due time a missing proof counts as a failure.",
     "proof: what the routine leaves behind when it really ran. A status that says success is not proof.",
-    "Kinds of proof: report (a file the run writes), commit (a commit on a data file), posted (a file in a folder of done items), run (a finished run of a GitHub Action).",
+    "Kinds of proof: report (a file the run writes. contains: a line that must be in it), commit (a commit on a data file), posted (a file in a folder of done items), run (a finished run of a GitHub Action).",
     "A daily check, itself a routine, compares due times with proofs and lists every routine that is late or missing.",
-    "When you add, pause or move a routine, change this file in the same step."
+    "When you add, pause or move a routine, change this file in the same step.",
+    "The entries below are examples and all switched off (active: false). Keep the ones you use, delete the rest."
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-23",
   "routines": [
     {
+      "name": "Morning brief",
+      "runs_as": "scheduled-task",
+      "repo": "yourname-os",
+      "active": false,
+      "due": { "cron": "41 6 * * 1-5", "tz": "Europe/Berlin" },
+      "late_after_min": 90,
+      "proof": { "kind": "report", "path": "journal/", "pattern": "*-W*.md", "contains": "### YYYY-MM-DD, morning brief" },
+      "routine_file": "routines/morning-brief.md",
+      "needs_computer": false
+    },
+    {
       "name": "Weekly calendar check",
-      "runs_as": "claude-session",
-      "active": true,
-      "due": { "cron": "45 14 * * 0", "tz": "Europe/Berlin" },
+      "runs_as": "scheduled-task",
+      "repo": "yourname-os",
+      "active": false,
+      "due": { "cron": "46 14 * * 0", "tz": "Europe/Berlin" },
       "late_after_min": 90,
       "proof": { "kind": "report", "path": "reports/", "pattern": "*-weekly-calendar-check.md" },
       "routine_file": "routines/weekly-calendar-check.md",
-      "session": "Routines",
       "needs_computer": false
     },
     {
       "name": "Pull website data",
       "runs_as": "github-action",
-      "active": true,
+      "repo": "yourname-website",
+      "active": false,
       "due": { "cron": "17 2 * * 1", "tz": "UTC" },
       "late_after_min": 360,
       "proof": { "kind": "commit", "path": "data/search-console.json" },
@@ -35,7 +48,8 @@
     {
       "name": "Morning post",
       "runs_as": "web-host-function",
-      "active": true,
+      "repo": "yourname-content",
+      "active": false,
       "due": { "cron": "10 8 * * 1-5", "tz": "Europe/Berlin" },
       "late_after_min": 30,
       "proof": { "kind": "posted", "path": "posted/", "field": "published_at" },
@@ -46,6 +60,7 @@
     {
       "name": "Monthly export from a website without an API",
       "runs_as": "desktop-session",
+      "repo": "yourname-os",
       "active": false,
       "due": { "cron": "30 9 2 * *", "tz": "Europe/Berlin" },
       "late_after_min": 1440,
