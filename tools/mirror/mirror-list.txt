@@ -1,0 +1,10 @@
+# What every arm gets from the head. One path per line, starting at the head's top folder.
+# A line that ends in / is a whole folder. Skills and settings keep their place in the arm,
+# everything else lands in the arm's head-knowledge/ folder.
+# Shared files never name a client. What belongs to one client lives in that client's arm.
+knowledge/00-core/about-me.md
+knowledge/00-core/permissions.md
+knowledge/00-core/writing-style.md
+.claude/settings.json
+.claude/skills/wrap-up/
+.claude/skills/task/
