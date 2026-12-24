@@ -26,7 +26,6 @@ If you want to start somewhere, start with these three, in this order: morning p
 | Thu 13:40 | Writing style: Claude's drafts next to the mails I actually sent | Claude Code session | up to three new rules for the style profile, as a proposal |
 | Fri 07:44 | Invoices I received go to the accounting tool | Claude Code session, the one routine allowed to forward mail: approved senders, one fixed address | forwarded mails with a label |
 | Fri 07:52 | Channel numbers, every other week | Claude Code session | an analysis in the repo |
-| Fri 08:37 | Read every meeting recording of the week once | Claude Code session | tasks, waiting points and post ideas in the repo |
 | Fri 11:47 | Harvest: what the week's sessions learned goes where it belongs | Claude Code session | a journal entry |
 | Fri 14:21 | Weekly retro | Claude Code session | a journal entry |
 | Sun 14:46 | Calendar check | Claude Code session | a report, and small fixes to my own entries |
