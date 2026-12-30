@@ -36,6 +36,7 @@ Most of these steps have the same story: something broke or annoyed me, and I fi
 | CRM as the only place for deals | Leads and deals live in the CRM, the repo only points there | Sep | you have more than five open deals |
 | Word list | One page with the words Claude uses for things in my system, so that one word means one thing | Dec 11 | you and Claude use three words for the same thing |
 | Timetable and daily check | Every routine with its due time and proof. The daily check covers the ones in Claude so far, the rest is still being built. See [ROUTINES.md](ROUTINES.md#look-for-the-proof) | Dec 12 | you have five routines or more |
+| Cowork mailbox | Claude Code in the cloud hands browser work to Cowork through a Drive folder and gets a receipt back. See [COWORK-MAILBOX.md](COWORK-MAILBOX.md) | Dec 29 | you copy orders from one Claude to the other every week |
 
 ## What I took out again
 
