@@ -6,7 +6,7 @@ This kit helps you write it all down yourself, so your AI reads it before every 
 
 ![The octopus: one head with the rules, one arm per project. Rules go down into every arm, the status comes back up](octopus.png)
 
-Version 2, December 2026. What changed: [CHANGELOG.md](CHANGELOG.md). A word you don't know: [Words](#words).
+Version 2.1, December 2026. What changed: [CHANGELOG.md](CHANGELOG.md). A word you don't know: [Words](#words).
 
 | You want to | Go to |
 |---|---|
@@ -14,6 +14,7 @@ Version 2, December 2026. What changed: [CHANGELOG.md](CHANGELOG.md). A word you
 | stay with ChatGPT, or start without GitHub | [NO-GITHUB.md](NO-GITHUB.md), the small version. The rest of this page needs Claude |
 | see a filled one first | [the bike workshop](examples/bike-workshop/README.md), a made-up example |
 | run tasks on a schedule, without you | [ROUTINES.md](ROUTINES.md), from week 5 on |
+| hand browser work from the cloud to Cowork | [COWORK-MAILBOX.md](COWORK-MAILBOX.md), once your head runs |
 | know what comes after the four weeks | [WHAT-CAME-LATER.md](WHAT-CAME-LATER.md) |
 
 ## What never goes in
@@ -201,6 +202,7 @@ The four weeks are the foundation. What I built in afterwards stands in [WHAT-CA
 | [`templates/`](templates) | house rules, permissions, block for sending mail, arm, routine, morning brief, timetable, lay-reader test |
 | [`examples/`](examples) | a filled head (made up) and my own week |
 | [`ROUTINES.md`](ROUTINES.md) | tasks on a schedule, connectors, what went wrong |
+| [`COWORK-MAILBOX.md`](COWORK-MAILBOX.md) | how Claude Code in the cloud hands browser work to Cowork |
 | [`NO-GITHUB.md`](NO-GITHUB.md) | the small version: three files, no repo |
 | [`UPKEEP.md`](UPKEEP.md) | the monthly tidy-up and the way back after mishaps |
 | [`WHAT-CAME-LATER.md`](WHAT-CAME-LATER.md) | the blocks I built after the first month |
@@ -223,6 +225,7 @@ The four weeks are the foundation. What I built in afterwards stands in [WHAT-CA
 | `CLAUDE.md` | the house rules Claude reads first |
 | Skill | a recipe you call with `/name` |
 | Connector | a plug from your AI into a tool, like email or calendar |
+| Cowork | the part of Claude in the desktop app that does tasks on your computer, also in your browser |
 | Routine | a task that starts on a schedule. Claude's menu calls it a scheduled task |
 | Mirror | a checked copy, from the head to an arm or back |
 

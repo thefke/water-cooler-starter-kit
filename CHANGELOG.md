@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1, December 30, 2026
+
+New: [the Cowork mailbox](COWORK-MAILBOX.md). Claude Code in the cloud hands browser work to Cowork through a folder in Google Drive. Nothing else changed, your repos need no update.
+
 ## 2.0, December 23, 2026
 
 Repaired:
